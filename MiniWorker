@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job4U – Minijobs für Jugendliche</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #4f46e5, #6366f1);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #4f46e5;
+            margin-bottom: 10px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .cta {
+            background: #4f46e5;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+            border-radius: 15px;
+        }
+
+        .cta a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: white;
+            color: #4f46e5;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Job4U</h1>
+    <p>Die App für sichere Minijobs für Jugendliche – einfach, legal und flexibel.</p>
+</header>
+
+<div class="container">
+    <h2>Was ist Job4U?</h2>
+    <p>
+        Job4U verbindet Jugendliche ab 14 Jahren mit passenden Minijobs in ihrer Umgebung.
+        Ob Nachhilfe, Babysitten oder Aushilfe im Geschäft – alles über eine sichere App.
+    </p>
+
+    <h2>So funktioniert es</h2>
+    <div class="features">
+        <div class="card">
+            <h3>1️⃣ Registrieren</h3>
+            <p>Jugendliche erstellen ein Profil mit ihren Fähigkeiten und Verfügbarkeiten.</p>
+        </div>
+        <div class="card">
+            <h3>2️⃣ Job finden</h3>
+            <p>Passende Minijobs in der Nähe werden direkt in der App angezeigt.</p>
+        </div>
+        <div class="card">
+            <h3>3️⃣ Geld verdienen</h3>
+            <p>Nach erledigtem Job erfolgt die Auszahlung sicher und transparent.</p>
+        </div>
+    </div>
+
+    <h2>Vorteile für Jugendliche</h2>
+    <ul>
+        <li>Flexible Arbeitszeiten neben Schule</li>
+        <li>Faire Bezahlung</li>
+        <li>Nur geprüfte Arbeitgeber</li>
+        <li>Einhaltung aller Jugendschutzgesetze</li>
+    </ul>
+
+    <h2>Vorteile für Arbeitgeber</h2>
+    <ul>
+        <li>Schnell Hilfe finden</li>
+        <li>Motivierte junge Arbeitskräfte</li>
+        <li>Einfache Abwicklung über die App</li>
+    </ul>
+
+    <div class="cta">
+        <h2>Starte mit Job4U</h2>
+        <p>Die App für deinen ersten Job – sicher und unkompliziert.</p>
+        <a href="#">App kommt bald</a>
+    </div>
+</div>
+
+<footer>
+    © 2026 Job4U – Schul- & Wirtschaftsprojekt
+</footer>
+
+</body>
+</html>
